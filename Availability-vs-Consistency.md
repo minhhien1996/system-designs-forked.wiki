@@ -87,7 +87,7 @@ Active-active failover can also be referred to as master-master failover.
 
 ### Master-slave and master-master
 
-This topic is further discussed in the [Database](#database) section:
+This topic is further discussed in the [Database](https://github.com/minhhien1996/system-designs-forked/wiki/Database) section:
 
 * [Master-slave replication](https://github.com/minhhien1996/system-designs-forked/wiki/Database#master-slave-replication)
 * [Master-master replication](https://github.com/minhhien1996/system-designs-forked/wiki/Database#master-master-replication)
